@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background-color:lightgrey;
+    color:black;
+    line-height:1.6;
+}
+
+.hero{
+    background:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("https://images.unsplash.com/photo-1460925895917-afdab827c52f");
+    background-size:cover;
+    background-position:center;
+    text-align:center;
+    padding-top:100px;
+    padding-bottom:100px;
+    color:white;
+}
+
+.hero h1{
+    font-size:50px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    margin-bottom:20px;
+}
+
+.hero button{
+    background-color:blue;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.hero button:hover{
+    background-color:darkblue;
+}
+
+.services{
+    margin-top:60px;
+    margin-bottom:60px;
+}
+
+.services h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.service-card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-5px);
+}
+
+.clients{
+    background:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.clients h2{
+    margin-bottom:20px;
+}
+
+.logos{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.logos a img{
+    width:120px;
+    height:60px;
+    object-fit:contain;
+    opacity:0.7;
+    transition:0.3s;
+}
+
+.logos a img:hover{
+    opacity:1;
+}
+
+.contact{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+    margin-top:60px;
+}
+
+.contact h2{
+    margin-bottom:10px;
+}
+
+.contact p{
+    margin-bottom:20px;
+}
+
+.contact button{
+    background-color:blue;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.contact button:hover{
+    background-color:darkblue;
+}
+
+@media (max-width:900px){
+
+    .service-grid{
+        grid-template-columns:1fr;
+    }
+
+    .logos{
+        justify-content:center;
+    }
+}
